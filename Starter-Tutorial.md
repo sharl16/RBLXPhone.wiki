@@ -18,6 +18,29 @@ _Στήν γραμμή 12 & 13 αφόρα αν θές να πρέπει να κ�
 
 Μετά απο την γραμμή 17 έως την 26 έχει επιλόγες για διάφορα text που έχει το Bank App
 
+`!!Για να δουλέψει το Bank App θα πρέπει να βάλεις το σωστό value για leaderstats στο CONFIG ή να μην χρησιμοποιήσεις leaderstats, διαφορετικά δεν θα δουλέψει!!`
+
+1. Πήγαινε στο φάκελο που έχεις το leaderstats script (Λογικά στο ServerScriptService)
+2. Βρές την γραμμή που αφορά τα λεφτά και δες τι Name έχεις: (εδώ ειναι money.Name = "Money"
+
+![image](https://github.com/sharl16/RBLXPhone/assets/111990066/944ef803-ca7d-44a9-aa1c-6c5b0ea7bbdc)
+
+3. Πήγαινε στο CONFIG και στην γραμμή 18 άλλαξε το CONFIG.LEADERSTATS_CURRENCY_NAME σε αυτό που βρήκες στα leaderstats:
+
+![image](https://github.com/sharl16/RBLXPhone/assets/111990066/9e2eb27f-d618-4fc4-bca2-56a8de0a37b6)
+
+* Ένας πιο γρήγορος και εύκολος τρόπος να βρείς ποίο όνομα έχεις στα leaderstats είναι με το stock leaderboard του Roblox, όμως μπορεί να το έχεις απενεργοποιήσει για να βάλεις δικό σου custom HUD, όποτε δεν θα ισχυεί.
+
+![image](https://github.com/sharl16/RBLXPhone/assets/111990066/dd4a4c26-0f9e-4490-be73-7aaa9180d7dc)
+
+_Αν δέν θές να δουλεύει με leaderstats, άλλαξε το CONFIG.START_AMNT_CASH στην γραμμή 17 σε ότι ποσό θες:_
+
+![image](https://github.com/sharl16/RBLXPhone/assets/111990066/89c32d1a-11b9-4705-8fb4-cda761fb64a1)
+
+
+***
+
+
 Στην 28, αφορά για το πώς να χερείζεται τα username τα scripts, αν θα είναι με απλά game.Players.LocalPlayer.Username ή με game.Players.LocalPlayer.DisplayName. Απλο Username βγένει το πρώτο username που εφτίαξες με το Account σου, ενώ DisplayName είναι το Username που έχεις τώρα. Το αλλάζεις με ενα απλο string:
 
 ![](https://cdn.discordapp.com/attachments/996709211675308063/1253455666354458676/image.png?ex=6675eb0e&is=6674998e&hm=6fb2c8fd50961470b5f9700a001a8f94ef100f7f8ccd4514e52030bc04bd2880&)
